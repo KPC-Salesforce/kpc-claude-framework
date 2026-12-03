@@ -1,0 +1,10 @@
+{
+  "name": "kpc-sf-core",
+  "displayName": "KPC Salesforce Core",
+  "version": "0.1.0",
+  "description": "Socle KPC pour les projets Salesforce : conventions Apex, initialisation de projet, garde-fous.",
+  "author": {
+    "name": "KPC Consulting"
+  },
+  "keywords": ["salesforce", "apex", "kpc", "conventions"]
+}

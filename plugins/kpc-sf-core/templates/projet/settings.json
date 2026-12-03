@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "kpc": {
+      "source": {
+        "source": "git",
+        "url": "<URL du dépôt kpc-claude-framework>"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "kpc-sf-core@kpc": true
+  }
+}

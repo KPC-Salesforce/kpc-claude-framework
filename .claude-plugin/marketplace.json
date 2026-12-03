@@ -1,0 +1,17 @@
+{
+  "name": "kpc",
+  "owner": {
+    "name": "KPC Consulting"
+  },
+  "metadata": {
+    "description": "Framework Claude Code KPC : skills, agents, hooks et commandes réutilisables pour les projets Salesforce."
+  },
+  "plugins": [
+    {
+      "name": "kpc-sf-core",
+      "source": "./plugins/kpc-sf-core",
+      "description": "Socle KPC pour les projets Salesforce : conventions, initialisation de projet, garde-fous.",
+      "version": "0.1.0"
+    }
+  ]
+}
